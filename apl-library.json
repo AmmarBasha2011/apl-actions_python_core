@@ -1,0 +1,20 @@
+{
+  "name": "actions_python_core",
+  "package": "actions-python-core",
+  "version": "1.0.0",
+  "title": "مكتبة actions_python_core — مكتبة actions للغة APL للغة APL",
+  "description": "مكتبة actions للغة APL. كلمات عربية للغة APL تلف حزمة actions.",
+  "entry": "actions_python_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "actions-python-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "actions_python_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-actions_python_core"
+}
