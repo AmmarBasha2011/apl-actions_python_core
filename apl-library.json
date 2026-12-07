@@ -2,7 +2,7 @@
   "name": "actions_python_core",
   "package": "actions-python-core",
   "version": "1.0.0",
-  "title": "مكتبة actions_python_core — مكتبة actions للغة APL للغة APL",
+  "title": "مكتبة actions_python_core للغة APL",
   "description": "مكتبة actions للغة APL. كلمات عربية للغة APL تلف حزمة actions.",
   "entry": "actions_python_core_funcs.py",
   "license": "PSF-2.0",
